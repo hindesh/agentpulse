@@ -1,0 +1,27 @@
+# AgentPulse — Sample Queries
+# Copy any of these into the web UI or POST to /query
+
+# Latency / performance
+Why is our API showing high P99 latency?
+What's causing the slowdown in the checkout service?
+Our response times degraded after the 2pm deploy — what happened?
+
+# Error rates
+What's causing the elevated error rate in production?
+Why are we seeing 503 errors on the payments endpoint?
+The error budget is burning — where are the failures coming from?
+
+# Memory / resources
+Is there a memory leak in the worker service?
+The background job pod keeps OOM-killing — why?
+Heap usage is growing monotonically on the batch processor.
+
+# Deployments
+Should we rollback the latest deployment?
+Did the v2.4.1 release introduce a regression?
+Is it safe to promote the canary to 100%?
+
+# Infrastructure
+Are we experiencing CPU throttling on the API pods?
+The database connection pool is exhausted — root cause?
+Disk I/O is spiking on the storage nodes — what's using it?

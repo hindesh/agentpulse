@@ -1,0 +1,12 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.4
+httpx==0.28.1
+
+# LLM providers — install only what you need
+anthropic==0.43.0
+openai==1.58.1
+requests==2.32.3
+
+# Observability
+langfuse==2.59.1
